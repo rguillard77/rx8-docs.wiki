@@ -3,12 +3,12 @@
 ### Probes
 * Oil Sandwitch plate - https://www.amazon.fr/dp/B09DT6TSX4
 * Water Temperature Pipe Gauge Adapter - https://www.amazon.fr/dp/B07K85XB5T
-* Oil pressure probe - https://www.amazon.fr/dp/B07J6FMQXW
+* Pressure Sensor Transducer 150PSI - https://www.amazon.fr/dp/B07J6FMQXW
 * Temperature probe x2  (Oil and Water) - https://www.amazon.fr/dp/B088V5653M
 * NE555 - https://www.amazon.fr/dp/B08YP4Z6X8
 
 ### Module
-* ADS1115 - https://www.amazon.fr/dp/B07QHWLTTS?ref=ppx
+* ADS1115 - https://www.amazon.fr/dp/B07QHWLTTS
 * MAX31865 x2 - https://www.amazon.fr/dp/B081J6HPXG
 * 4LVLSHFT - https://www.amazon.fr/dp/B07RY15XMJ
 * ESP32 C3 - https://www.amazon.fr/dp/B0DS23ML1L
@@ -39,4 +39,10 @@
 * IPEX to SMA adapter - https://www.amazon.fr/dp/B0BN8TK71Y 
 
 <img width="883" height="766" alt="image" src="https://github.com/user-attachments/assets/6a04a9d6-cbdf-478c-b23d-b56822e70424" />
+
+### Compression tester
+* Raspberry Pi0 2 WH - https://www.amazon.fr/Raspberry-Pi-Zero-2-WH
+* Raspberry breakout cable - https://www.amazon.fr/dp/B07KB3JF68
+* ADS1115 - https://www.amazon.fr/dp/B07QHWLTTS
+* Pressure Sensor Transducer 200PSI - https://www.amazon.fr/dp/B07HLSQWR9
 
