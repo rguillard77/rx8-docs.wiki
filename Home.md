@@ -37,3 +37,5 @@
 * GPS Antenna - https://www.amazon.fr/dp/B07DJ3ZQM1
 * IPEX to SMA adapter - https://www.amazon.fr/dp/B0BN8TK71Y 
 
+<img width="883" height="766" alt="image" src="https://github.com/user-attachments/assets/6a04a9d6-cbdf-478c-b23d-b56822e70424" />
+
