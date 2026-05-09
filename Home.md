@@ -5,6 +5,7 @@
 * Water Temperature Pipe Gauge Adapter - https://www.amazon.fr/dp/B07K85XB5T
 * Oil pressure probe - https://www.amazon.fr/dp/B07J6FMQXW
 * Temperature probe x2  (Oil and Water) - https://www.amazon.fr/dp/B088V5653M
+* NE555 - https://www.amazon.fr/dp/B08YP4Z6X8
 
 ### Module
 * ADS1115 - https://www.amazon.fr/dp/B07QHWLTTS?ref=ppx
