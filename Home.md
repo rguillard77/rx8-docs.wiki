@@ -13,7 +13,7 @@
 * 4LVLSHFT - https://www.amazon.fr/dp/B07RY15XMJ
 * ESP32 C3 - https://www.amazon.fr/dp/B0DS23ML1L
 * TJA1051 - https://www.amazon.fr/dp/B07DK52YYG
-* 12v-5v converter 25w- https://www.amazon.fr/dp/B0G485KPRV
+* 12v-5v converter 25w - https://www.amazon.fr/dp/B0G485KPRV
 
 ## Display unit
 * T-Display - https://www.amazon.fr/dp/B09J112YR7
