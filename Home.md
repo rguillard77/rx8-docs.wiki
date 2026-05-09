@@ -19,6 +19,7 @@
 * TJA1051 - https://www.amazon.fr/dp/B07DK52YYG
 * 12v-5v converter - https://www.amazon.fr/dp/B07DJ5HZ7G
 * 5V Relay x1 - https://www.amazon.fr/dp/B07BVXT1ZK
+* Optocoupler PC817 x1 - https://www.amazon.fr/dp/B07X46SYQT 
 
 ## Dashboard unit
 * Raspberry pi5 - https://www.amazon.fr/dp/B0CK3L9WD3
@@ -26,5 +27,13 @@
 * SSD Hat - https://www.amazon.fr/dp/B0CPLF6JYX
 * SSD - https://www.amazon.fr/dp/B088CMZ534
 * 12v-5v converter 50w - https://www.amazon.fr/dp/B0G486GYCC
+
+## Dashboard power unit & GPS
 * 5V Relay x1 - https://www.amazon.fr/dp/B07BVXT1ZK 
+* ESP32 C3 - https://www.amazon.fr/dp/B0DS23ML1L
+* 12v-5v converter - https://www.amazon.fr/dp/B07DJ5HZ7G
+* Optocoupler PC817 x2 - https://www.amazon.fr/dp/B07X46SYQT
+* GPS Module - https://www.amazon.fr/dp/B0FKH26344
+* GPS Antenna - https://www.amazon.fr/dp/B07DJ3ZQM1
+* IPEX to SMA adapter - https://www.amazon.fr/dp/B0BN8TK71Y 
 
