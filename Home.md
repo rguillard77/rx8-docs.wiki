@@ -29,8 +29,7 @@
 * SSD - https://www.amazon.fr/dp/B088CMZ534
 * 12v-5v converter 50w - https://www.amazon.fr/dp/B0G486GYCC
 
-<img width="1026" height="570" alt="image" src="https://github.com/user-attachments/assets/06ee1a0e-9e13-462a-9790-92100d52d076" />
-
+<img width="1025" height="542" alt="image" src="https://github.com/user-attachments/assets/a347e013-d43d-4701-b825-cce9453d6626" />
 
 ## Dashboard power unit & GPS
 * 5V Relay x1 - https://www.amazon.fr/dp/B07BVXT1ZK 
