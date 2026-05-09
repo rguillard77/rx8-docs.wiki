@@ -33,7 +33,7 @@
 * 5V Relay x1 - https://www.amazon.fr/dp/B07BVXT1ZK 
 * ESP32 C3 - https://www.amazon.fr/dp/B0DS23ML1L
 * 12v-5v converter - https://www.amazon.fr/dp/B07DJ5HZ7G
-* Optocoupler PC817 x2 - https://www.amazon.fr/dp/B07X46SYQT
+* Optocoupler PC817 - https://www.amazon.fr/dp/B07X46SYQT
 * GPS Module - https://www.amazon.fr/dp/B0FKH26344
 * GPS Antenna - https://www.amazon.fr/dp/B07DJ3ZQM1
 * IPEX to SMA adapter - https://www.amazon.fr/dp/B0BN8TK71Y 
