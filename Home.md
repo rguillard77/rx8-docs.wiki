@@ -24,6 +24,7 @@
 
 ## Dashboard unit
 * Raspberry pi5 - https://www.amazon.fr/dp/B0CK3L9WD3
+* 10' Display - https://www.amazon.fr/dp/B098762GVK
 * CAN Hat - https://www.amazon.fr/dp/B09JKJCMHN
 * SSD Hat - https://www.amazon.fr/dp/B0CPLF6JYX
 * SSD - https://www.amazon.fr/dp/B088CMZ534
